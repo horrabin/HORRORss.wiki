@@ -3,12 +3,12 @@
 
 <h2>Features</h2>
 
-<ul><li>ease to use<br>
+<ul><li>Ease to use<br>
 </li><li>RSS 0.9x compatible<br>
 </li><li>RSS 1.0 compatible<br>
 </li><li>RSS 2.0 compatible<br>
 </li><li>Atom compatible<br>
-</li><li>cache system</li></ul>
+</li><li>Cache system</li></ul>
 
 <h2>Dependencies</h2>
 It requires <a href='http://sparta-xml.sourceforge.net/'>Sparta-XML</a>, a light-weight XML parser based on <a href='http://en.wikipedia.org/wiki/Xpath'>XPath</a>.
