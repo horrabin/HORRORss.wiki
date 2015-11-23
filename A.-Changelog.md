@@ -1,9 +1,9 @@
 **v2.2.0**
-  * Added the possibility to create custom date parsers
+  * Added the ability to create custom date parsers
 
 **v2.1.0**
   * Solved a bug getting the element link from Atom files
-  * Added the possibility to create custom parsers
+  * Added the ability to create custom parsers
 
 **v2.0.2**
   * Solved a bug parsing files with BOM character
